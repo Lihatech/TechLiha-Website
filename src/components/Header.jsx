@@ -17,7 +17,7 @@ const navItems = [
 function Brand({ onClick }) {
   return (
     <Link className="site-brand" to="/" aria-label="Techliha home" onClick={onClick}>
-      <img src="/images/lihatech-logo-official.png" alt="" />
+      <img src="/images/techliha-logo-official.png" alt="" />
       <span>
         <b>Techliha</b>
         <small>Plan • Practice • Patience</small>

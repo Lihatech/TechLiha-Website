@@ -30,7 +30,7 @@ export default function RouteLoader() {
           <span className="route-loader__logo-shine" />
           <img
             className="route-loader__logo"
-            src="/images/lihatech-logo-official.png"
+            src="/images/techliha-logo-official.png"
             alt=""
           />
         </div>

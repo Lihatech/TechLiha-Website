@@ -14,7 +14,7 @@ export default function ContactPage() {
     course: "Agentic AI course enquiry",
   };
   const subject = subjectMap[topic] || "Techliha enquiry";
-  const emailHref = `mailto:info@lihatech.com?subject=${encodeURIComponent(subject)}`;
+  const emailHref = `mailto:info@techliha.com?subject=${encodeURIComponent(subject)}`;
   const backLink =
     topic === "project"
       ? { to: "/services", label: "Back to services" }
@@ -52,7 +52,7 @@ export default function ContactPage() {
           <Reveal className="contact-card" delay={0} interactive>
             <Mail size={24} />
             <p className="marketing-eyebrow">EMAIL</p>
-            <h2>info@lihatech.com</h2>
+            <h2>info@techliha.com</h2>
             <p>Projects, partnerships, and course enquiries.</p>
             <a href={emailHref}>
               Write to us <ArrowRight size={16} />

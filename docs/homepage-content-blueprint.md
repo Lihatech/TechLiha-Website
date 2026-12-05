@@ -110,7 +110,7 @@ Use the three testimonials currently published on techliha.com:
 **Eyebrow:** Start a conversation  
 **Headline:** Have a process that should work smarter?
 
-**Email:** info@lihatech.com  
+**Email:** info@techliha.com
 **Phone:** +91 97670 37492
 
 Primary action: Start a project  
@@ -118,8 +118,8 @@ Secondary action: Call techliha
 
 ## Source notes
 
-- Official website: https://www.lihatech.com/
-- LinkedIn company feed: https://www.linkedin.com/company/lihatech/posts/?feedView=all
+- Official website: https://www.techliha.com/
+- LinkedIn company feed: https://www.linkedin.com/company/techliha/posts/?feedView=all
 - Publicly indexed Twin_AI post and MVP post from the techliha LinkedIn company
   activity, retrieved through public LinkedIn profiles that shared the posts.
 

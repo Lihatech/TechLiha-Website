@@ -26,7 +26,7 @@ export default function Footer() {
       <div className="site-shell site-footer__main">
         <div className="site-footer__about">
           <Link className="site-brand" to="/" aria-label="Techliha home">
-            <img src="/images/lihatech-logo-official.png" alt="" />
+            <img src="/images/techliha-logo-official.png" alt="" />
             <span>
               <b>Techliha</b>
               <small>Plan • Practice • Patience</small>
@@ -49,7 +49,7 @@ export default function Footer() {
         ))}
         <div className="site-footer__contact">
           <b>Contact</b>
-          <a href="mailto:info@lihatech.com">info@lihatech.com</a>
+          <a href="mailto:info@techliha.com">info@techliha.com</a>
           <a href="tel:+919172743364">+91 9172743364</a>
           <a
             href="https://www.instagram.com/techliha?igsh=aDUzMm5qN2R3aTAw"
@@ -59,7 +59,7 @@ export default function Footer() {
             Instagram
           </a>
           <a
-            href="https://www.linkedin.com/company/lihatech/"
+            href="https://www.linkedin.com/company/techliha/"
             target="_blank"
             rel="noreferrer"
           >

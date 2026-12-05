@@ -1,16 +1,16 @@
-import partsMonitoring1 from "../assets/projects/parts-monitoring/1.webp";
-import partsMonitoring2 from "../assets/projects/parts-monitoring/2.webp";
-import partsMonitoring3 from "../assets/projects/parts-monitoring/3.webp";
-import partsMonitoring4 from "../assets/projects/parts-monitoring/4.webp";
-import partsMonitoring5 from "../assets/projects/parts-monitoring/5.webp";
-import perfumeChatbot1 from "../assets/projects/perfume-chatbot/1.webp";
-import perfumeChatbot2 from "../assets/projects/perfume-chatbot/2.webp";
-import perfumeChatbot3 from "../assets/projects/perfume-chatbot/3.webp";
-import whatsappBot1 from "../assets/projects/whatsapp-bot/1.webp";
-import whatsappBot2 from "../assets/projects/whatsapp-bot/2.webp";
-import whatsappBot3 from "../assets/projects/whatsapp-bot/3.webp";
-import whatsappBot4 from "../assets/projects/whatsapp-bot/4.webp";
-import whatsappBot5 from "../assets/projects/whatsapp-bot/5.webp";
+import partsMonitoring1 from "../assets/projects/parts-monitoring/1.png";
+import partsMonitoring2 from "../assets/projects/parts-monitoring/2.png";
+import partsMonitoring3 from "../assets/projects/parts-monitoring/3.png";
+import partsMonitoring4 from "../assets/projects/parts-monitoring/4.png";
+import partsMonitoring5 from "../assets/projects/parts-monitoring/5.png";
+import perfumeChatbot1 from "../assets/projects/perfume-chatbot/1.png";
+import perfumeChatbot2 from "../assets/projects/perfume-chatbot/2.png";
+import perfumeChatbot3 from "../assets/projects/perfume-chatbot/3.png";
+import whatsappBot1 from "../assets/projects/whatsapp-bot/1.png";
+import whatsappBot2 from "../assets/projects/whatsapp-bot/2.png";
+import whatsappBot3 from "../assets/projects/whatsapp-bot/3.png";
+import whatsappBot4 from "../assets/projects/whatsapp-bot/4.png";
+import whatsappBot5 from "../assets/projects/whatsapp-bot/5.png";
 
 export const projects = [
   {

@@ -2,9 +2,9 @@
 
 const SITE = {
   name: "Techliha",
-  url: "https://lihatech.com",
-  defaultImage: "https://lihatech.com/og-image.png",
-  twitter: "@lihatech",
+  url: "https://techliha.com",
+  defaultImage: "https://techliha.com/og-image.png",
+  twitter: "@techliha",
 };
 
 export const SEO_DATA = {
