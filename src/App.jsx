@@ -11,6 +11,7 @@ import LiquidGlassSystem from "./components/LiquidGlassSystem";
 import MainLayout from "./layout/MainLayout";
 import ScrollToTopButton from "./components/ScrollToTopButton";
 import { Analytics } from "@vercel/analytics/react";
+import SITE from "./config/seo.config";
 
 /* ---------------- Lazy Pages ---------------- */
 const NotFound = lazy(() => import("./pages/NotFoundPage"));
@@ -129,19 +130,42 @@ const routes = [
 ];
 
 /* ---------------- SEO Helper ---------------- */
-function SEO({ title, description }) {
+function SEO({ title, description, noindex = false }) {
+  const { pathname } = useLocation();
+
   useEffect(() => {
     document.title = title;
+    const path = pathname === "/" ? "/" : pathname.replace(/\/+$/, "");
+    const url = `${SITE.url}${path}`;
+    const copy = description || title;
+    const setMeta = (attribute, key, content) => {
+      let element = document.head.querySelector(`meta[${attribute}="${key}"]`);
+      if (!element) {
+        element = document.createElement("meta");
+        element.setAttribute(attribute, key);
+        document.head.appendChild(element);
+      }
+      element.content = content;
+    };
 
-    let metaDesc = document.querySelector('meta[name="description"]');
-    if (!metaDesc) {
-      metaDesc = document.createElement("meta");
-      metaDesc.name = "description";
-      document.head.appendChild(metaDesc);
+    let canonical = document.head.querySelector('link[rel="canonical"]');
+    if (!canonical) {
+      canonical = document.createElement("link");
+      canonical.rel = "canonical";
+      document.head.appendChild(canonical);
     }
-
-    metaDesc.content = description || title;
-  }, [title, description]);
+    canonical.href = url;
+    setMeta("name", "description", copy);
+    setMeta("name", "robots", noindex ? "noindex, follow" : "index, follow, max-image-preview:large");
+    setMeta("property", "og:site_name", SITE.name);
+    setMeta("property", "og:title", title);
+    setMeta("property", "og:description", copy);
+    setMeta("property", "og:url", url);
+    setMeta("property", "og:image", SITE.defaultImage);
+    setMeta("name", "twitter:title", title);
+    setMeta("name", "twitter:description", copy);
+    setMeta("name", "twitter:image", SITE.defaultImage);
+  }, [title, description, pathname, noindex]);
 
   return null;
 }
@@ -197,7 +221,7 @@ export default function App() {
                     path={path}
                     element={
                       <PageTransition>
-                        <SEO title={`${title} | Techliha.com`} />
+                        <SEO title={`${title} | Techliha`} />
                         {createElement(component)}
                       </PageTransition>
                     }
@@ -209,7 +233,7 @@ export default function App() {
                   path="*"
                   element={
                     <PageTransition>
-                      <SEO title="404 - Page Not Found | Techliha.com" />
+                      <SEO title="404 - Page Not Found | Techliha" noindex />
                       <NotFound />
                     </PageTransition>
                   }

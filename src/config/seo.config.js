@@ -2,8 +2,8 @@
 
 const SITE = {
   name: "Techliha",
-  url: "https://techliha.com",
-  defaultImage: "https://techliha.com/og-image.png",
+  url: "https://www.lihatech.com",
+  defaultImage: "https://www.lihatech.com/og-image.png",
   twitter: "@techliha",
 };
 
